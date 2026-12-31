@@ -1,0 +1,15 @@
+{
+  "name": "Cabinet FIDELIS",
+  "short_name": "FIDELIS",
+  "description": "Gestion des missions d'audit du cabinet FIDELIS",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#052045",
+  "theme_color": "#052045",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
